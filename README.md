@@ -21,4 +21,5 @@ Atgriezos GitHub ar svaigu profilu, lai vienuviet sakārtotu savus projektus, ek
 
 ---
 
-*Šī ir mana profila vizītkarte (*`murgonislv/murgonislv`*). Ja šeit vēl tukšs — viss vēl tikai sākas.*
+*Šī ir mana profila vizītkarte (`murgonislv/murgonislv`). Ja šeit vēl tukšs — viss vēl tikai sākas.*
+
